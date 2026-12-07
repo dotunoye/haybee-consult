@@ -819,7 +819,7 @@ a {
 }
 
 .image-wrapper {
-  border-radius: 16px;
+  border-radius: 10px;
   overflow: hidden;
   aspect-ratio: 1/1; /* Forces a tall, elegant portrait shape */
 }
@@ -843,7 +843,7 @@ a {
   background: var(--walnut, #201611);
   color: #ffffff;
   padding: 32px 40px;
-  border-radius: 16px;
+  border-radius: 10px;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -1151,13 +1151,14 @@ a {
   aspect-ratio: 1;
   overflow: hidden;
   border-radius: 8px;
-  background: var(--sand);
+  padding: 8px;
 }
 .service-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  border-radius: 8px;
 }
 .service-photo:hover img {
   transform: scale(1.035);
@@ -2417,14 +2418,14 @@ a {
     flex-direction: column-reverse;
     display: flex;
     gap: 14px;
-    padding: 14px;
+    padding: 1px;
   }
   .service-row-reverse .service-copy,
   .service-row-reverse .service-photo {
     order: initial;
   }
   .service-copy {
-    padding: 11px 6px 12px;
+    padding: 11px 6px 16px;
   }
   .service-copy h2 {
     font-size: 2.45rem;
@@ -2736,7 +2737,7 @@ a {
 /* Base Card Settings (Added Background Handlers) */
 .bento-card {
   position: relative;
-  border-radius: 24px;
+  border-radius: 10px;
   overflow: hidden;
   text-decoration: none;
   display: flex;
@@ -2810,11 +2811,17 @@ a {
 
   /* Scale down the typography for the small side-by-side squares so they don't break */
   .card-jv h3, .card-management h3 {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
   }
   .card-jv p, .card-management p {
     font-size: 0.85rem;
   }
+  .card-content h3 {
+  font-size: 1.3rem;
+}
+.bento-card {
+  padding: 20px;
+}
 }
 
 /* ========================================= */
@@ -2840,7 +2847,7 @@ a {
 .stat-number {
   font-family: 'Cardo', serif;
   font-size: clamp(3rem, 5vw, 4.5rem);
-  color: var(--walnut, #201611);
+  color: var(--cream);
   line-height: 1;
   margin-bottom: 12px;
 }
@@ -3217,430 +3224,6 @@ a {
   }
 }
 
-
-/* Page Base */
-.asset-management-page {
-  background-color: var(--walnut, #201611);
-  color: #ffffff;
-}
-
-/* ========================================= */
-/* 1. THE VAULT HERO                         */
-/* ========================================= */
-.vault-hero {
-  position: relative;
-  min-height: 90vh;
-  display: flex;
-  align-items: center;
-  padding: 120px 40px 40px;
-  max-width: 1400px;
-  margin: 0 auto;
-}
-
-.vault-hero-content {
-  width: 50%;
-  position: relative;
-  z-index: 2;
-  padding-right: 40px;
-}
-
-.vault-hero-content h1 {
-  font-family: 'Cardo', serif;
-  font-size: clamp(3.5rem, 5vw, 5rem);
-  line-height: 1.05;
-  margin: 16px 0 32px 0;
-}
-
-.vault-hero-content .hero-copy {
-  font-family: 'Urbanist', sans-serif;
-  font-size: 1.125rem;
-  color: rgba(255, 255, 255, 0.8);
-  max-width: 480px;
-  line-height: 1.7;
-}
-
-.vault-hero-image {
-  position: absolute;
-  right: 40px;
-  top: 120px;
-  bottom: 40px;
-  width: 45%;
-  border-radius: 16px;
-  overflow: hidden;
-}
-
-.vault-hero-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: brightness(0.85);
-}
-
-/* ========================================= */
-/* 2. STEWARDSHIP NARRATIVE (STICKY)         */
-/* ========================================= */
-.stewardship-narrative {
-  display: flex;
-  gap: 80px;
-  max-width: 1200px;
-  margin: 120px auto;
-  padding: 0 40px;
-  align-items: flex-start;
-}
-
-.narrative-sticky {
-  position: sticky;
-  top: 160px;
-  width: 40%;
-}
-
-.narrative-sticky h2 {
-  font-family: 'Cardo', serif;
-  font-size: clamp(2.5rem, 4vw, 3.5rem);
-  margin: 0 0 24px 0;
-  line-height: 1.1;
-  color: var(--peach, #FFEAD5);
-}
-
-.narrative-sticky p {
-  font-family: 'Urbanist', sans-serif;
-  font-size: 1.125rem;
-  line-height: 1.7;
-  color: rgba(255, 255, 255, 0.7);
-}
-
-.narrative-scrolling {
-  width: 60%;
-  display: flex;
-  flex-direction: column;
-  gap: 80px; /* Massive gap to force scrolling focus */
-}
-
-.narrative-block {
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
-  padding-top: 32px;
-}
-
-.block-number {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.4);
-  letter-spacing: 0.1em;
-}
-
-.narrative-block h3 {
-  font-family: 'Cardo', serif;
-  font-size: 2rem;
-  margin: 16px 0 16px 0;
-}
-
-.narrative-block p {
-  font-family: 'Urbanist', sans-serif;
-  font-size: 1rem;
-  line-height: 1.7;
-  color: rgba(255, 255, 255, 0.8);
-}
-
-/* ========================================= */
-/* 3. ECONOMICS BENTO GRID                   */
-/* ========================================= */
-.economics-bento {
-  max-width: 1200px;
-  margin: 160px auto;
-  padding: 0 40px;
-}
-
-.bento-header {
-  margin-bottom: 64px;
-}
-
-.bento-header h2 {
-  font-family: 'Cardo', serif;
-  font-size: 3rem;
-  margin: 0 0 8px 0;
-}
-
-.bento-header p {
-  font-family: 'Urbanist', sans-serif;
-  color: var(--peach, #FFEAD5);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  font-size: 0.85rem;
-}
-
-.eco-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-}
-
-.eco-card {
-  border-radius: 24px;
-  padding: 48px;
-}
-
-.dark-card {
-  background: #110c09; /* Darker than walnut */
-}
-
-.light-card {
-  background: var(--peach, #FFEAD5);
-  color: var(--walnut, #201611);
-}
-
-.outline-card {
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-}
-
-.wide-card {
-  grid-column: 1 / -1;
-}
-
-.eco-label {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin: 0 0 16px 0;
-  opacity: 0.8;
-}
-
-.eco-value {
-  font-family: 'Cardo', serif;
-  font-size: 3.5rem;
-  line-height: 1;
-  margin-bottom: 24px;
-}
-
-.eco-value span {
-  font-family: 'Urbanist', sans-serif;
-  font-size: 1rem;
-  opacity: 0.6;
-}
-
-.eco-desc {
-  font-family: 'Urbanist', sans-serif;
-  font-size: 1rem;
-  line-height: 1.6;
-  opacity: 0.9;
-}
-
-.outline-card h3 {
-  font-family: 'Cardo', serif;
-  font-size: 2rem;
-  margin: 0 0 32px 0;
-}
-
-.protocol-steps {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 32px;
-}
-
-.step h4 {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.9rem;
-  color: var(--peach, #FFEAD5);
-  margin: 0 0 8px 0;
-}
-
-.step p {
-  font-family: 'Urbanist', sans-serif;
-  font-size: 0.95rem;
-  color: rgba(255, 255, 255, 0.7);
-}
-
-/* ========================================= */
-/* 4. THE MANDATE FORM (PRIVATE BANKING)     */
-/* ========================================= */
-.mandate-section {
-  background: #0a0705; /* Deepest black/brown */
-  padding: 120px 40px;
-  margin-top: 120px;
-}
-
-.mandate-container {
-  max-width: 1000px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.mandate-text {
-  text-align: center;
-  margin-bottom: 80px;
-}
-
-.mandate-text h2 {
-  font-family: 'Cardo', serif;
-  font-size: clamp(3rem, 5vw, 4rem);
-  margin: 0 0 16px 0;
-}
-
-.mandate-text p {
-  font-family: 'Urbanist', sans-serif;
-  font-size: 1.125rem;
-  color: rgba(255, 255, 255, 0.7);
-  max-width: 500px;
-}
-
-.mandate-form {
-  width: 100%;
-  max-width: 800px;
-  display: flex;
-  flex-direction: column;
-  gap: 48px;
-}
-
-.form-row {
-  display: flex;
-  gap: 40px;
-}
-
-.form-group {
-  position: relative;
-  flex: 1;
-}
-
-.form-group.full-width {
-  width: 100%;
-}
-
-/* Minimalist Input Styling */
-.form-group input, 
-.form-group select {
-  width: 100%;
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
-  padding: 12px 0;
-  font-family: 'Urbanist', sans-serif;
-  font-size: 1.125rem;
-  color: #ffffff;
-  outline: none;
-  border-radius: 0;
-  transition: border-color 0.3s ease;
-}
-
-.form-group select {
-  cursor: pointer;
-  appearance: none;
-}
-.form-group select option {
-  background: #110c09;
-}
-
-.form-group input:focus,
-.form-group select:focus {
-  border-bottom-color: var(--peach, #FFEAD5);
-}
-
-/* Floating Labels */
-.form-group label {
-  position: absolute;
-  top: 12px;
-  left: 0;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: rgba(255, 255, 255, 0.5);
-  pointer-events: none;
-  transition: 0.3s ease all;
-}
-
-/* Float label up when input is focused or has text */
-.form-group input:focus ~ label,
-.form-group input:not(:placeholder-shown) ~ label {
-  top: -20px;
-  font-size: 0.75rem;
-  color: var(--peach, #FFEAD5);
-}
-
-.mandate-submit {
-  background: var(--peach, #FFEAD5);
-  color: var(--walnut, #201611);
-  border: none;
-  padding: 24px;
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 600;
-  font-size: 1rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  cursor: pointer;
-  border-radius: 12px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 12px;
-  transition: transform 0.2s ease, background 0.2s ease;
-  margin-top: 24px;
-}
-
-.mandate-submit:hover {
-  transform: translateY(-2px);
-  background: #ffffff;
-}
-
-/* ========================================= */
-/* MOBILE RESPONSIVENESS                     */
-/* ========================================= */
-@media (max-width: 1024px) {
-  .vault-hero {
-    flex-direction: column;
-    padding: 120px 24px 40px;
-  }
-  
-  .vault-hero-content {
-    width: 100%;
-    padding-right: 0;
-    margin-bottom: 40px;
-  }
-  
-  .vault-hero-image {
-    position: relative;
-    width: 100%;
-    right: 0;
-    top: 0;
-    height: 400px;
-  }
-
-  .stewardship-narrative {
-    flex-direction: column;
-    gap: 60px;
-    padding: 0 24px;
-  }
-  
-  .narrative-sticky, .narrative-scrolling {
-    width: 100%;
-  }
-  
-  .narrative-sticky {
-    position: relative;
-    top: 0;
-  }
-
-  .eco-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .protocol-steps {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .form-row {
-    flex-direction: column;
-    gap: 48px;
-  }
-  
-  .mandate-section {
-    padding: 80px 24px;
-  }
-}
-
 /* Landlord and tenant workspaces */
 .management-portal {
   min-height: 100vh;
@@ -3652,15 +3235,9 @@ a {
   border-color: var(--line);
   box-shadow: 0 4px 20px rgba(32, 22, 17, 0.05);
 }
-.management-portal .brand img {
-  filter: none;
-}
-.management-portal .site-header:not(.scrolled) .brand img {
-  filter: none;
-}
-.management-portal .portal-return {
-  color: var(--walnut);
-}
+.management-portal .brand img,
+.management-portal .site-header:not(.scrolled) .brand img { filter: none; }
+.management-portal .portal-return { color: var(--walnut); }
 .dashboard-shell {
   width: min(100% - 56px, 1280px);
   margin-inline: auto;
@@ -4761,4 +4338,131 @@ a {
     top: 10px;
     right: 10px;
   }
+}
+
+/* Property management page */
+.management-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(240px, 0.6fr);
+  align-items: end;
+  gap: clamp(36px, 8vw, 120px);
+  padding-top: 105px;
+  padding-bottom: 100px;
+}
+.management-intro-copy { max-width: 700px; }
+.management-intro h2 {
+  margin: 14px 0 22px;
+  font: 400 clamp(2.5rem, 5vw, 4.5rem)/1.02 var(--serif);
+  letter-spacing: -0.035em;
+}
+.management-intro h2 em { color: #927d6b; font-weight: 400; }
+.management-intro-copy > p:last-child {
+  max-width: 600px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.9;
+}
+.management-intro-image { position: relative; margin: 0; }
+.management-intro-image img {
+  width: 100%;
+  aspect-ratio: 1.22;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: transform .9s cubic-bezier(.16, 1, .3, 1);
+}
+.management-intro-image:hover img { transform: scale(1.015); }
+.management-intro-image figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 11px;
+  color: var(--ink-soft);
+  font-size: 9px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.management-intro-image figcaption span:first-child { color: #806f60; font-weight: 700; }
+.management-services { padding-top: 26px; padding-bottom: 108px; }
+.management-services .section-heading,
+.management-process .section-heading { margin-bottom: 42px; }
+.management-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.management-feature {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+  transition: opacity .8s ease, transform .8s cubic-bezier(.16, 1, .3, 1), box-shadow .35s ease;
+}
+.management-feature:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgb(32 22 17 / 8%); }
+.management-feature-image { position: relative; overflow: hidden; aspect-ratio: 1.42; background: var(--sand); }
+.management-feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .8s cubic-bezier(.16, 1, .3, 1);
+}
+.management-feature:hover .management-feature-image img { transform: scale(1.045); }
+.management-feature-index {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  padding: 7px 9px;
+  color: var(--walnut);
+  background: rgb(255 255 255 / 92%);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .13em;
+  transition: color .3s ease, background-color .3s ease;
+}
+.management-feature:hover .management-feature-index { color: #fff; background: var(--walnut); }
+.management-feature-copy { min-height: 118px; padding: 17px 18px 20px; }
+.management-feature-copy h3 { margin: 0 0 7px; font: 400 22px/1.2 var(--serif); }
+.management-feature-copy p { max-width: 300px; margin: 0; color: var(--ink-soft); font-size: 11px; line-height: 1.75; }
+.management-process { padding: 84px 0 94px; background: var(--sand); }
+.management-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #dfd5cb;
+}
+.management-steps li { min-height: 170px; padding: 21px 22px 0 0; transition: border-color .3s ease; }
+.management-steps li + li { padding-left: 22px; border-left: 1px solid #dfd5cb; }
+.management-steps li > span { color: #927d6b; font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+.management-steps h3 { margin: 18px 0 7px; font: 400 20px/1.25 var(--serif); }
+.management-steps p { max-width: 230px; margin: 0; color: var(--ink-soft); font-size: 10px; line-height: 1.7; }
+@media (max-width: 760px) {
+  .management-intro { grid-template-columns: 1fr 0.8fr; gap: 25px; padding-top: 72px; padding-bottom: 72px; }
+  .management-services { padding-bottom: 76px; }
+  .management-feature-grid { gap: 12px; }
+  .management-feature-copy { min-height: 136px; padding: 14px 13px 16px; }
+  .management-feature-copy h3 { font-size: 19px; }
+  .management-process { padding-block: 68px; }
+  .management-steps { grid-template-columns: 1fr 1fr; }
+  .management-steps li { min-height: 180px; padding-right: 16px; }
+  .management-steps li + li { padding-left: 16px; }
+  .management-steps li:nth-child(3) { padding-left: 0; border-left: 0; border-top: 1px solid #dfd5cb; }
+  .management-steps li:nth-child(4) { border-top: 1px solid #dfd5cb; }
+}
+@media (max-width: 560px) {
+  .management-intro { grid-template-columns: 1fr; }
+  .management-intro-image { max-width: 440px; }
+  .management-feature-grid { grid-template-columns: 1fr; gap: 16px; }
+  .management-feature { display: grid; grid-template-columns: 42% 1fr; min-height: 145px; }
+  .management-feature-image { aspect-ratio: auto; min-height: 145px; }
+  .management-feature-copy { align-self: center; min-height: 0; padding: 16px; }
+  .management-feature-copy h3 { font-size: 20px; }
+}
+@media (max-width: 420px) {
+  .management-steps { grid-template-columns: 1fr; }
+  .management-steps li,
+  .management-steps li + li,
+  .management-steps li:nth-child(3) { min-height: 0; padding: 19px 0; border-left: 0; border-top: 1px solid #dfd5cb; }
+  .management-steps li:first-child { border-top: 0; }
+  .management-steps h3 { margin-top: 13px; }
 }
